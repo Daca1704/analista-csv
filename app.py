@@ -57,10 +57,10 @@ margin-top:10px;
 </h3>
 
 <p style="color:#60a5fa;font-size:16px;">
-Daniel Camilo Ortiz Rojas •
-Jesús Alonso Guerrero Mario •
-Yeison Patiño Mercado •
-Joan Alexis Benítez Monsalve •
+Daniel Camilo Ortiz Rojas
+Jesús Alonso Guerrero Mario
+Yeison Patiño Mercado
+Joan Alexis Benítez Monsalve
 Cristhian Camilo García Sánchez
 </p>
 
