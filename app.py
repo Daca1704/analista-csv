@@ -39,20 +39,31 @@ def probar_conexion():
 
 with gr.Blocks(title="Analista de datos CSV") as demo:
 
-    gr.Markdown("""
+gr.Markdown("""
 # 📊 Analista de datos CSV
 
 Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás
 
-<div align="center">
+<div style="
+background:#0f172a;
+padding:15px;
+border-radius:12px;
+text-align:center;
+margin-top:10px;
+">
 
-### 👨‍💻 Equipo de Desarrollo
+<h3 style="color:white;">
+👨‍💻 Equipo de Desarrollo
+</h3>
 
-🔵 **Daniel Camilo Ortiz Rojas**  
-🟢 **Jesús Alonso Guerrero Mario**  
-🟣 **Yeison Patiño Mercado**  
-🟠 **Joan Alexis Benitez Monsalve**  
-🔴 **Cristhian Camilo Garcia Sanchez**
+<p style="color:#60a5fa;font-size:16px;">
+Daniel Camilo Ortiz Rojas •
+Jesús Alonso Guerrero Mario •
+Yeison Patiño Mercado •
+Joan Alexis Benítez Monsalve •
+Cristhian Camilo García Sánchez
+</p>
+
 </div>
 """)
 
