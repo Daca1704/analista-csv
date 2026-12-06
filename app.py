@@ -41,18 +41,21 @@ with gr.Blocks(title="Analista de datos CSV") as demo:
     gr.Markdown("""
 # 📊 Analista de datos CSV
 
-Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás
+### 🏛️ Universidad Santo Tomás
 
-<div align="center">
+**Computación en la Nube · Facultad de Estadística**
 
-### 👨‍💻 Equipo de Desarrollo
+---
 
-**Daniel Camilo Ortiz Rojas**  
-**Jesús Alonso Guerrero Mario**  
-**Yeison Patiño Mercado**  
-**Joan Alexis Benitez Monsalve**  
-**Cristhian Camilo Garcia Sanchez**
-</div>
+## 👨‍💻 Equipo de Desarrollo
+
+🔹 **Daniel Camilo Ortiz Rojas**  
+🔹 **Jesús Alonso Guerrero Mario**  
+🔹 **Yeison Patiño Mercado**  
+🔹 **Joan Alexis Benítez Monsalve**  
+🔹 **Cristhian Camilo García Sánchez**
+
+---
 """)
 
     datos = gr.State(None)
