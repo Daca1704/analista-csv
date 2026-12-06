@@ -44,9 +44,7 @@ with gr.Blocks(title="Analista de datos CSV") as demo:
 ### 🏛️ Universidad Santo Tomás
 
 **Computación en la Nube · Facultad de Estadística**
-
 ---
-
 ## 👨‍💻 Equipo de Desarrollo
 
 🔹 **Daniel Camilo Ortiz Rojas**  
@@ -54,7 +52,6 @@ with gr.Blocks(title="Analista de datos CSV") as demo:
 🔹 **Yeison Patiño Mercado**  
 🔹 **Joan Alexis Benítez Monsalve**  
 🔹 **Cristhian Camilo García Sánchez**
-
 ---
 """)
 
