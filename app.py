@@ -41,89 +41,19 @@ with gr.Blocks(title="Analista de datos CSV") as demo:
     gr.Markdown("""
 # 📊 Analista de datos CSV
 
-### Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás
+Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás
+
+<div align="center">
+
+### 👨‍💻 Equipo de Desarrollo
+
+**Daniel Camilo Ortiz Rojas**  
+**Jesús Alonso Guerrero Mario**  
+**Yeison Patiño Mercado**  
+**Joan Alexis Benitez Monsalve**  
+**Cristhian Camilo Garcia Sanchez**
+</div>
 """)
-
-    gr.HTML("""
-    <div style="
-        background: linear-gradient(135deg, #0f172a, #2563eb);
-        padding: 25px;
-        border-radius: 18px;
-        margin: 15px 0;
-        text-align: center;
-        box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
-    ">
-
-        <h2 style="
-            color:white;
-            margin-bottom:20px;
-            font-family:Arial;
-        ">
-            👨‍💻 Equipo de Desarrollo
-        </h2>
-
-        <div style="
-            display:flex;
-            flex-wrap:wrap;
-            justify-content:center;
-            gap:10px;
-        ">
-
-            <span style="
-                background:white;
-                color:#2563eb;
-                padding:12px 20px;
-                border-radius:30px;
-                font-weight:bold;
-            ">
-                Daniel Camilo Ortiz Rojas
-            </span>
-
-            <span style="
-                background:white;
-                color:#16a34a;
-                padding:12px 20px;
-                border-radius:30px;
-                font-weight:bold;
-            ">
-                Jesús Alonso Guerrero Mario
-            </span>
-
-            <span style="
-                background:white;
-                color:#7c3aed;
-                padding:12px 20px;
-                border-radius:30px;
-                font-weight:bold;
-            ">
-                Yeison Patiño Mercado
-            </span>
-
-            <span style="
-                background:white;
-                color:#ea580c;
-                padding:12px 20px;
-                border-radius:30px;
-                font-weight:bold;
-            ">
-                Joan Alexis Benítez Monsalve
-            </span>
-
-            <span style="
-                background:white;
-                color:#dc2626;
-                padding:12px 20px;
-                border-radius:30px;
-                font-weight:bold;
-            ">
-                Cristhian Camilo García Sánchez
-            </span>
-
-        </div>
-
-    </div>
-    """)
-
 
     datos = gr.State(None)
 
