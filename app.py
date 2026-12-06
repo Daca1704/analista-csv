@@ -47,13 +47,13 @@ with gr.Blocks(title="Analista de datos CSV") as demo:
 
 ---
 
-## 👨‍💻 Equipo de Desarrollo
+## 👥 Equipo de Desarrollo
 
-🔹 **Daniel Camilo Ortiz Rojas**  
-🔹 **Jesús Alonso Guerrero Mario**  
-🔹 **Yeison Patiño Mercado**  
-🔹 **Joan Alexis Benítez Monsalve**  
-🔹 **Cristhian Camilo García Sánchez**
+👨‍💻 **Daniel Camilo Ortiz Rojas**  
+👨‍💻 **Jesús Alonso Guerrero Mario**  
+👨‍💻 **Yeison Patiño Mercado**  
+👨‍💻 **Joan Alexis Benítez Monsalve**  
+👨‍💻 **Cristhian Camilo García Sánchez**
 
 ---
 
