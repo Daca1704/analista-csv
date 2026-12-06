@@ -49,7 +49,7 @@ Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás
 ### 👨‍💻 Equipo de Desarrollo
 
 🔵 **Daniel Camilo Ortiz Rojas**  
-🟢 **Jesus Guerrero**  
+🟢 **Jesús Alonso Guerrero Mario**  
 🟣 **Jesús Alonso Guerrero Mario**  
 🟠 **Joan Alexis Benitez Monsalve**  
 🔴 **Cristhian Camilo Garcia Sanchez**
