@@ -48,11 +48,11 @@ Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás
 
 ### 👨‍💻 Equipo de Desarrollo
 
-🔵 **Daniel Ortiz**  
+🔵 **Daniel Camilo Ortiz Rojas**  
 🟢 **Jesus Guerrero**  
-🟣 **Yeison Patiño**  
-🟠 **Joan Benitez**  
-🔴 **Cristhian Garcia**
+🟣 **Jesús Alonso Guerrero Mario**  
+🟠 **Joan Alexis Benitez Monsalve**  
+🔴 **Cristhian Camilo Garcia Sanchez**
 
 </div>
 """)
