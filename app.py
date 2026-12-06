@@ -61,7 +61,6 @@ Daniel Camilo Ortiz Rojas
 Jesús Alonso Guerrero Mario
 Yeison Patiño Mercado
 Joan Alexis Benítez Monsalve
-Cristhian Camilo García Sánchez
 </p>
 
 </div>
