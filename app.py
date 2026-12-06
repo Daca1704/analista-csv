@@ -38,7 +38,7 @@ def probar_conexion():
 
 with gr.Blocks(title="Analista de datos CSV") as demo:
 
-gr.Markdown("""
+    gr.Markdown("""
 # 📊 Analista de datos CSV
 
 Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás
