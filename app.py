@@ -50,10 +50,9 @@ Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás
 
 🔵 **Daniel Camilo Ortiz Rojas**  
 🟢 **Jesús Alonso Guerrero Mario**  
-🟣 **Jesús Alonso Guerrero Mario**  
+🟣 **Yeison Patiño Mercado**  
 🟠 **Joan Alexis Benitez Monsalve**  
 🔴 **Cristhian Camilo Garcia Sanchez**
-
 </div>
 """)
 
