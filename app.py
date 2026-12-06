@@ -41,7 +41,7 @@ with gr.Blocks(title="Analista de datos CSV") as demo:
     gr.Markdown("""
 # 📊 Analista de datos CSV
 
-### 🏛️ Universidad Santo Tomás
+## 🏛️ Universidad Santo Tomás
 
 **Computación en la Nube · Facultad de Estadística**
 
